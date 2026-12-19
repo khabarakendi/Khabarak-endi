@@ -1,6 +1,726 @@
 {
-  "lastUpdated": "2026-12-19T13:12:20.456528Z",
+  "lastUpdated": "2026-12-19T17:42:04.684059Z",
   "articles": [
+    {
+      "title": "مجلس التعاون يدين استهداف محطة كهرباء في جازان ويؤكد تضامنه مع السعودية",
+      "url": "https://www.almashhad.news/news/513581",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153182Z"
+    },
+    {
+      "title": "سفارة اليمن في برلين تنظم فعالية تضامنية مع تعز وتدعو إلى إنهاء الحصار الحوثي",
+      "url": "https://www.almashhad.news/news/513580",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153294Z"
+    },
+    {
+      "title": "محمد صلاح يعود إلى طرابزون وفحوص تحسم مشاركته أمام كوجالي",
+      "url": "https://www.almashhad.news/news/513579",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153367Z"
+    },
+    {
+      "title": "مقتل طفل بعد رفضه طلباً لمليشيا الحوثي ونساء ينتزعن جثمانه",
+      "url": "https://www.almashhad.news/news/513578",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153432Z"
+    },
+    {
+      "title": "عدن وتعز على طاولة لقاء رسمي.. بحث ملف النازحين ومطالبات بكسر الحصار",
+      "url": "https://www.almashhad.news/news/513577",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153494Z"
+    },
+    {
+      "title": "سفارة الجمهورية اليمنية في برلين تقيم فعالية يوم التضامن مع تعز",
+      "url": "https://www.almashhad.news/news/513576",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153554Z"
+    },
+    {
+      "title": "مأرب.. إشهار هيئة شعبية لتوحيد جهود الإسناد وحشد الطاقات لإنهاء الحصار",
+      "url": "https://www.almashhad.news/news/513575",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153615Z"
+    },
+    {
+      "title": "عاجل: الحوثيون يطالبون سكان هذا الحي في صنعاء بالإخلاء",
+      "url": "https://www.almashhad.news/news/513574",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153696Z"
+    },
+    {
+      "title": "قصف يستهدف حي الزنقل قرب مستشفى الأمراض النفسية في تعز وسط أنباء عن ضحايا مدنيين",
+      "url": "https://www.almashhad.news/news/513573",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153760Z"
+    },
+    {
+      "title": "صحفي ينتقد منع مرور شاحنات البضائع في مريس داعيًا إلى استثناء المواطنين",
+      "url": "https://www.almashhad.news/news/513572",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153819Z"
+    },
+    {
+      "title": "شاهد: القوات المسلحة اليمنية تعلن تنفيذ 1323 عملية عسكرية وتحييد 402 من عناصر مليشيا الحوثي",
+      "url": "https://www.almashhad.news/news/513571",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153877Z"
+    },
+    {
+      "title": "استشهاد إعلامي عسكري من أبناء تعز خلال أداء واجبه في جبهات الجوف",
+      "url": "https://www.almashhad.news/news/513570",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153936Z"
+    },
+    {
+      "title": "تعز تشتعل.. الجيش والمقاومة يكسرون هجوماً حوثياً عنيفاً شمال غرب المدينة والطيران الحربي يشن 20 غارة نارية على مواقع المليشيا",
+      "url": "https://www.almashhad.news/news/513569",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.153993Z"
+    },
+    {
+      "title": "دخول جماهير المولودية إلى مدرجات رادس قبل موعدها يربك مواجهة الإفريقي",
+      "url": "https://www.almashhad.news/news/513568",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.154050Z"
+    },
+    {
+      "title": "حلف قبائل اليمن يدعو لتحرك عاجل لفك حصار تعز ويطالب السعودية بجسر جوي للدواء والسلاح",
+      "url": "https://www.almashhad.news/news/513567",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.154108Z"
+    },
+    {
+      "title": "فانكوفر وايتكابس يهزم نيو إنجلاند ويحرز كأس الدوري الأمريكي للمرة الأولى",
+      "url": "https://www.almashhad.news/news/513566",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.154167Z"
+    },
+    {
+      "title": "بعد تفجير الحوثيين منزله.. استشهاد الشاعر أبو عساف الجرادي في تعز",
+      "url": "https://www.almashhad.news/news/513565",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.154225Z"
+    },
+    {
+      "title": "مبابي وبيلينغهام يعودان إلى قائمة ريال مدريد أمام ديبورتيفو",
+      "url": "https://www.almashhad.news/news/513564",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.154285Z"
+    },
+    {
+      "title": "سوريا ترحب بإدانة مجلس الأمن القصف الإسرائيلي الذي أودى بحياة 4 جنود أمميين ك وتطالب بمحاسبة المسؤولين",
+      "url": "https://www.almashhad.news/news/513563",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.154346Z"
+    },
+    {
+      "title": "القوات المسلحة تستهدف تجمعات وتحركات مليشيا الحوثي في الجوف وتدمر معدات تابعة لها",
+      "url": "https://www.almashhad.news/news/513562",
+      "source": "www.almashhad-alyemeni.com",
+      "date": "2026-12-19T17:39:59.154410Z"
+    },
+    {
+      "title": "7635 نازحاً في الفردوس.. المكتب التنفيذي في عدن يراجع تقارير النزوح والموانئ والمنطقة الحرة",
+      "url": "https://al-tagheer.com/news456354.html",
+      "source": "www.al-tagheer.com",
+      "date": "2026-12-19T17:40:14.434035Z"
+    },
+    {
+      "title": "فيديو إطلاق المفرقعات من لبنان وليس في “حي المطار القديم” بتعز",
+      "url": "https://almushahid.net/147590/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.401620Z"
+    },
+    {
+      "title": "تعز: مقتل وإصابة 26 مدنيًا بقصفٍ وقنص حوثي",
+      "url": "https://almushahid.net/147566/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.401738Z"
+    },
+    {
+      "title": "كيف تحولت الأغنية في تعز إلى ذاكرةٍ حية؟",
+      "url": "https://almushahid.net/147562/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.401806Z"
+    },
+    {
+      "title": "شمسان يطالب بآلية دولية لفك “حصار تعز”",
+      "url": "https://almushahid.net/147538/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.401986Z"
+    },
+    {
+      "title": "بسبب الحصار.. “المجاعة” تتربص بتعز (فيديو)",
+      "url": "https://almushahid.net/147463/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.402165Z"
+    },
+    {
+      "title": "احتجاجات النازحين تقطع طريق “لحج – عدن”",
+      "url": "https://almushahid.net/147460/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.402224Z"
+    },
+    {
+      "title": "كلفة توريد الغذاء تتضاعف.. “حصار تعز” يحوّل فائض النقد إلى أزمة سيولة",
+      "url": "https://almushahid.net/147457/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.402287Z"
+    },
+    {
+      "title": "الموجز الصباحي- 16 ديسمبر 2026 (بودكاست)",
+      "url": "https://almushahid.net/147451/",
+      "source": "www.almushahid.net",
+      "date": "2026-12-19T17:40:25.402348Z"
+    },
+    {
+      "title": "تعز.. قلعة الجمهورية ومعركة كسر المشروع الحوثي",
+      "url": "https://nashwannews.com/270477",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696022Z"
+    },
+    {
+      "title": "بيان لموظفي نقابة موظفي شركات الهاتف النقال تستنكر تسخير الحوثيين قطاع الاتصالات",
+      "url": "https://nashwannews.com/270476",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696129Z"
+    },
+    {
+      "title": "الذائدون عن المكارم كلمات عادل الأحمدي ألحان وغناء محمد الوديع",
+      "url": "https://nashwannews.com/270475",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696197Z"
+    },
+    {
+      "title": "حول الإعلان عن مشروع شركة اتصالات في اليمن",
+      "url": "https://nashwannews.com/270474",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696262Z"
+    },
+    {
+      "title": "لسنا محايدين لكننا صادقون في معركتنا الإعلامية والفكرية!",
+      "url": "https://nashwannews.com/270473",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696323Z"
+    },
+    {
+      "title": "ما وراء تحركات الجبهات: هل تدير القيادة الشرعية في اليمن \"هندسة استراتيجية\" كبرى لحسم المعركة؟",
+      "url": "https://nashwannews.com/270471",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696437Z"
+    },
+    {
+      "title": "العامر بذكرى 2 ديسمبر: تحرير صنعاء مهمة مقدسة وليست مفروشة بالورود",
+      "url": "https://nashwannews.com/270469",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696552Z"
+    },
+    {
+      "title": "مأرب: استكمال تحضيرات إحياء الذكرى الـ9 لثورة 2 ديسمبر",
+      "url": "https://nashwannews.com/270468",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696610Z"
+    },
+    {
+      "title": "من التعاطف إلى التصنيف الإرهابي: انتصار للدبلوماسية اليمنية واختبار للوعي الدولي",
+      "url": "https://nashwannews.com/270467",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696684Z"
+    },
+    {
+      "title": "الحوثيون بين قتل الجسد ومحو الهوية.. تعز وإب نموذجا",
+      "url": "https://nashwannews.com/270466",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696743Z"
+    },
+    {
+      "title": "السعودية والحوثي.. التعايش المستحيل!",
+      "url": "https://nashwannews.com/270465",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696799Z"
+    },
+    {
+      "title": "هزيمتنا المنكرة.. القاسم الوطني المشترك",
+      "url": "https://nashwannews.com/270464",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.696855Z"
+    },
+    {
+      "title": "الحرب الإرهابية الإيرانية في المنطقة",
+      "url": "https://nashwannews.com/270461",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.697024Z"
+    },
+    {
+      "title": "ريالان لبلدٍ واحد.. كيف مزّق الحوثيون الريال اليمني؟",
+      "url": "https://nashwannews.com/270460",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.697082Z"
+    },
+    {
+      "title": "لهذه الأسباب نرفض خطاب الكراهية القائم على الوصم النمطي",
+      "url": "https://nashwannews.com/270458",
+      "source": "www.nashwannews.com",
+      "date": "2026-12-19T17:41:05.697195Z"
+    },
+    {
+      "title": "تحذيرات من موجة برد وغبار تضرب مناطق واسعة في اليمن",
+      "url": "https://www.newsyemen.net/news107120.html",
+      "source": "www.newsyemen.net",
+      "date": "2026-12-19T17:41:06.494076Z"
+    },
+    {
+      "title": "الصوفي: المال الفاسد يحكم رقاب اليمنيين ويقوّض معركة مواجهة الحوثيين",
+      "url": "https://www.newsyemen.net/news107119.html",
+      "source": "www.newsyemen.net",
+      "date": "2026-12-19T17:41:06.494180Z"
+    },
+    {
+      "title": "استقرار بلا تعافٍ.. الريال اليمني يحافظ على سعره والمواطن يواجه الغلاء",
+      "url": "https://www.newsyemen.net/news107118.html",
+      "source": "www.newsyemen.net",
+      "date": "2026-12-19T17:41:06.494247Z"
+    },
+    {
+      "title": "فشل التسلل يدفع الحوثيين لتوسيع القصف.. صواريخ تطال قرى تعز",
+      "url": "https://www.newsyemen.net/news107117.html",
+      "source": "www.newsyemen.net",
+      "date": "2026-12-19T17:41:06.494310Z"
+    },
+    {
+      "title": "اختراقات أمنية تضرب الحوثيين.. نقل القيادات واستنفار في صنعاء",
+      "url": "https://www.newsyemen.net/news107116.html",
+      "source": "www.newsyemen.net",
+      "date": "2026-12-19T17:41:06.494370Z"
+    },
+    {
+      "title": "غارات للتحالف تستهدف مواقع وآليات للحوثيين في لحج وتعز",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191442?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ba%25d8%25a7%25d8%25b1%25d8%25a7%25d8%25aa-%25d9%2584%25d9%2584%25d8%25aa%25d8%25ad%25d8%25a7%25d9%2584%25d9%2581-%25d8%25aa%25d8%25b3%25d8%25aa%25d9%2587%25d8%25af%25d9%2581-%25d9%2585%25d9%2588%25d8%25a7%25d9%2582%25d8%25b9-%25d9%2588%25d8%25a2%25d9%2584%25d9%258a%25d8%25a7%25d8%25aa-%25d9%2584%25d9%2584%25d8%25ad",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324453Z"
+    },
+    {
+      "title": "متحدث الجيش اليمني يوضح مستجدات المعارك مع الحوثيين في 7 محافظات",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191437?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2585%25d8%25aa%25d8%25ad%25d8%25af%25d8%25ab-%25d8%25a7%25d9%2584%25d8%25ac%25d9%258a%25d8%25b4-%25d9%258a%25d9%2588%25d8%25b6%25d8%25ad-%25d9%2585%25d8%25b3%25d8%25aa%25d8%25ac%25d8%25af%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d9%2585%25d8%25b9%25d8%25a7%25d8%25b1%25d9%2583-%25d9%2585%25d8%25b9-%25d8%25a7%25d9%2584",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324557Z"
+    },
+    {
+      "title": "مأرب.. إشهار هيئة شعبية لإسناد تعز وحشد الجهود لإنهاء الحصار الحوثي",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191436?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2585%25d8%25a3%25d8%25b1%25d8%25a8-%25d8%25a5%25d8%25b4%25d9%2587%25d8%25a7%25d8%25b1-%25d9%2587%25d9%258a%25d8%25a6%25d8%25a9-%25d8%25b4%25d8%25b9%25d8%25a8%25d9%258a%25d8%25a9-%25d9%2584%25d8%25a5%25d8%25b3%25d9%2586%25d8%25a7%25d8%25af-%25d8%25aa%25d8%25b9%25d8%25b2-%25d9%2588%25d8%25ad%25d8%25b4%25d8%25af",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324624Z"
+    },
+    {
+      "title": "من برلين إلى تعز.. صرخة تضامن دولية تطالب بإنهاء الحصار الحوثي",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191433?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2585%25d9%2586-%25d8%25a8%25d8%25b1%25d9%2584%25d9%258a%25d9%2586-%25d8%25a5%25d9%2584%25d9%2589-%25d8%25aa%25d8%25b9%25d8%25b2-%25d8%25b5%25d8%25b1%25d8%25ae%25d8%25a9-%25d8%25aa%25d8%25b6%25d8%25a7%25d9%2585%25d9%2586-%25d8%25af%25d9%2588%25d9%2584%25d9%258a%25d8%25a9-%25d8%25aa%25d8%25b7%25d8%25a7%25d9%2584",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324700Z"
+    },
+    {
+      "title": "دخول الحوثيين يزرع الخوف في ريف تعز.. انتهاكات تطارد السكان داخل منازلهم",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191429?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25af%25d8%25ae%25d9%2588%25d9%2584-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%258a%25d9%2586-%25d9%258a%25d8%25b2%25d8%25b1%25d8%25b9-%25d8%25a7%25d9%2584%25d8%25ae%25d9%2588%25d9%2581-%25d9%2581%25d9%258a-%25d8%25b1%25d9%258a%25d9%2581-%25d8%25aa%25d8%25b9%25d8%25b2-%25d8%25a7%25d9%2586",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324765Z"
+    },
+    {
+      "title": "استمرار المعارك الشرسة في تعز والجيش اليمني يقصف مواقع الحوثيين بالجوف ومأرب",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191417?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d8%25b3%25d8%25aa%25d9%2585%25d8%25b1%25d8%25a7%25d8%25b1-%25d8%25a7%25d9%2584%25d9%2585%25d8%25b9%25d8%25a7%25d8%25b1%25d9%2583-%25d8%25a7%25d9%2584%25d8%25b4%25d8%25b1%25d8%25b3%25d8%25a9-%25d9%2581%25d9%258a-%25d8%25aa%25d8%25b9%25d8%25b2-%25d9%2588%25d8%25a7%25d9%2584%25d8%25ac%25d9%258a%25d8%25b4-%25d8%25a7",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324827Z"
+    },
+    {
+      "title": "الجيش اليمني يعلن التصدي لهجمات حوثية في ثلاث جبهات بمأرب",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191422?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d9%2584%25d8%25ac%25d9%258a%25d8%25b4-%25d8%25a7%25d9%2584%25d9%258a%25d9%2585%25d9%2586%25d9%258a-%25d9%258a%25d8%25b9%25d9%2584%25d9%2586-%25d8%25a7%25d9%2584%25d8%25aa%25d8%25b5%25d8%25af%25d9%258a-%25d9%2584%25d9%2587%25d8%25ac%25d9%2585%25d8%25a7%25d8%25aa-%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d8%25a9",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324901Z"
+    },
+    {
+      "title": "غارات على صنعاء وتعز تستهدف مواقع حوثية ومقطورات غاز",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191418?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ba%25d8%25a7%25d8%25b1%25d8%25a7%25d8%25aa-%25d8%25b9%25d9%2584%25d9%2589-%25d8%25b5%25d9%2586%25d8%25b9%25d8%25a7%25d8%25a1-%25d9%2588%25d8%25aa%25d8%25b9%25d8%25b2-%25d8%25aa%25d8%25b3%25d8%25aa%25d9%2587%25d8%25af%25d9%2581-%25d9%2585%25d9%2588%25d8%25a7%25d9%2582%25d8%25b9-%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.324961Z"
+    },
+    {
+      "title": "مقتل مواطن وإصابة آخر بانفجار لغم حوثي في اليتمة شمال الجوف",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191413?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2585%25d9%2582%25d8%25aa%25d9%2584-%25d9%2585%25d9%2588%25d8%25a7%25d8%25b7%25d9%2586-%25d9%2588%25d8%25a5%25d8%25b5%25d8%25a7%25d8%25a8%25d8%25a9-%25d8%25a2%25d8%25ae%25d8%25b1-%25d8%25a8%25d8%25a7%25d9%2586%25d9%2581%25d8%25ac%25d8%25a7%25d8%25b1-%25d9%2584%25d8%25ba%25d9%2585-%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a",
+      "source": "www.yemenmonitor.com",
+      "date": "2026-12-19T17:41:29.325020Z"
+    },
+    {
+      "title": "عاجل: أنباء عن سيطرة الحو ثيين على قرية «دُبَه» في صبر",
+      "url": "https://yemennewsnow.com/details/3558279",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.164544Z"
+    },
+    {
+      "title": "عاجل: غارتان جويتان تستهدفان أسلحة وتحصينات الحو ثي في معسكر الأمن المركزي شرقي تعز",
+      "url": "https://yemennewsnow.com/details/3558291",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.164655Z"
+    },
+    {
+      "title": "إعدام طفل في المسراخ بتعز.. الحوثيون يقتلون عمر الجرادي ويمنعون أسرته من استلام جثمانه",
+      "url": "https://yemennewsnow.com/details/3558304",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.164749Z"
+    },
+    {
+      "title": "إنذار طوارئ إنساني.. أزمة المياه في سرار تهدد حياة السكان وتنذر بمخاطر النزوح الداخلي",
+      "url": "https://yemennewsnow.com/details/3558286",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.164816Z"
+    },
+    {
+      "title": "البرلمان العربي يدين استهداف محطة كهرباء في جازان ويدعو لمحاسبة المليشيا",
+      "url": "https://yemennewsnow.com/details/3558299",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.164879Z"
+    },
+    {
+      "title": "الأمم المتحدة: نقص اللقاحات يهدد نحو 80 ألف رضيع في تعز",
+      "url": "https://yemennewsnow.com/details/3558300",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.164942Z"
+    },
+    {
+      "title": "محافظ تعز يرأس اجتماع لجنة الطوارئ لمناقشة المستجدات والقضايا بالمحافظة",
+      "url": "https://yemennewsnow.com/details/3558306",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165004Z"
+    },
+    {
+      "title": "مدير الخدمة المدنية في لحج يستعرض أنشطة وإنجازات 2026م وخطط 2027م",
+      "url": "https://yemennewsnow.com/details/3558310",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165064Z"
+    },
+    {
+      "title": "مقتل طفل بعد رفضه طلباً لمليشيا الحوثي ونساء ينتزعن جثمانه",
+      "url": "https://yemennewsnow.com/details/3558314",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165124Z"
+    },
+    {
+      "title": "عدن وتعز على طاولة لقاء رسمي.. بحث ملف النازحين ومطالبات بكسر الحصار",
+      "url": "https://yemennewsnow.com/details/3558307",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165187Z"
+    },
+    {
+      "title": "صخرة ضخمة تسقط على فتاة وتحتجزها 8 ساعات",
+      "url": "https://yemennewsnow.com/details/3558320",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165249Z"
+    },
+    {
+      "title": "جامعة عدن تنضم إلى شبكة المركز الإقليمي العربي للتعليم عن بُعد",
+      "url": "https://yemennewsnow.com/details/3558316",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165309Z"
+    },
+    {
+      "title": "القوات المسلحة تعلن تحييد 303 حوثيين وإحباط هجمات في جبهات تعز",
+      "url": "https://yemennewsnow.com/details/3558318",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165367Z"
+    },
+    {
+      "title": "سفارة اليمن في برلين تنظم فعالية تضامنية مع تعز وتدعو إلى إنهاء الحصار الحوثي",
+      "url": "https://yemennewsnow.com/details/3558325",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165426Z"
+    },
+    {
+      "title": "طوارئ تعز تحيل مسؤولين في شركة النفط إلى النيابة وتشدد على ضبط أسعار الغاز",
+      "url": "https://yemennewsnow.com/details/3558331",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165486Z"
+    },
+    {
+      "title": "رئيس هيئة الإسناد اللوجستي يترأس اجتماعاً لقيادة دائرة الخدمات الطبية العسكرية",
+      "url": "https://yemennewsnow.com/details/3558332",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165546Z"
+    },
+    {
+      "title": "التوجيه المعنوي بشرطة مأرب ينفذ برنامجًا توعويًا لموظفي الهجرة والجوازات",
+      "url": "https://yemennewsnow.com/details/3558333",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165603Z"
+    },
+    {
+      "title": "مجلس التعاون يدين استهداف محطة كهرباء في جازان ويؤكد تضامنه مع السعودية",
+      "url": "https://yemennewsnow.com/details/3558334",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165659Z"
+    },
+    {
+      "title": "عاجل: معارك عنيفة جنوب جبل صبر بتعز بين الجيش والحو ثيين",
+      "url": "https://yemennewsnow.com/details/3558335",
+      "source": "yemennownews.com",
+      "date": "2026-12-19T17:41:36.165729Z"
+    },
+    {
+      "title": "هيئة الإعلام والثقافة ونقابة الصحفيين والإعلاميين الجنوبيين يبحثان تعزيز الشراكة وتطوير العمل الإعلامي",
+      "url": "https://almahranews.com/archives/27561",
+      "source": "almahranews.com",
+      "date": "2026-12-19T17:41:37.667082Z"
+    },
+    {
+      "title": "الهيئة العسكرية للجيش والأمن الجنوبي بالمهرة تعقد اجتماعها الدوري وتدعو لإنصاف الكفاءات الأمنية وصرف المرتبات المتوقفة الغيضة / الأربعاء 9 ديسمبر 2026م",
+      "url": "https://almahranews.com/archives/27557",
+      "source": "almahranews.com",
+      "date": "2026-12-19T17:41:37.667194Z"
+    },
+    {
+      "title": "برعاية كريمة من الرئيس الزبيدي.. انتقالي حضرموت يكرّم كوكبة من المعلمين والمعلمات تقديراً لعطائهم التربوي",
+      "url": "https://almahranews.com/archives/27549",
+      "source": "almahranews.com",
+      "date": "2026-12-19T17:41:37.667267Z"
+    },
+    {
+      "title": "بيان صادر عن مرجعية الجنوب الشيخ عبدالرب النقيب للإحتشاد الجماهيري الجنوبي في الثلاثين من نوفمبر في العاصمة عدن",
+      "url": "https://almahranews.com/archives/27540",
+      "source": "almahranews.com",
+      "date": "2026-12-19T17:41:37.667388Z"
+    },
+    {
+      "title": "تدفق الإمدادات إلى تعز عبر “الهنجر” يسقط ورقة الحصار الإعلامية",
+      "url": "https://taiztoday.net/2026/12/19/%d8%aa%d8%af%d9%81%d9%82-%d8%a7%d9%84%d8%a5%d9%85%d8%af%d8%a7%d8%af%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%aa%d8%b9%d8%b2-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d9%87%d9%86%d8%ac%d8%b1-%d9%8a%d8%b3%d9%82/",
+      "source": "taiztoday.net",
+      "date": "2026-12-19T17:41:50.992002Z"
+    },
+    {
+      "title": "قوات صنعاء تحكم سيطرتها على جبهة الأقروض ومنطقة “دُبّة” بجبل صبر في تعز ​",
+      "url": "https://taiztoday.net/2026/12/19/%d9%82%d9%88%d8%a7%d8%aa-%d8%b5%d9%86%d8%b9%d8%a7%d8%a1-%d8%aa%d8%ad%d9%83%d9%85-%d8%b3%d9%8a%d8%b7%d8%b1%d8%aa%d9%87%d8%a7-%d8%b9%d9%84%d9%89-%d8%ac%d8%a8%d9%87%d8%a9-%d8%a7%d9%84%d8%a3%d9%82%d8%b1/",
+      "source": "taiztoday.net",
+      "date": "2026-12-19T17:41:50.992107Z"
+    },
+    {
+      "title": "جرف النصر، عقدة الإمداد وساحة الرسائل..!!",
+      "url": "https://www.ibb-news.com/199161",
+      "source": "www.ibb-news.com",
+      "date": "2026-12-19T17:42:00.734191Z"
+    },
+    {
+      "title": "في الذكرى الـ39: حماس تؤكد أن البندقية والعودة لا تسقطان بالتقادم",
+      "url": "https://www.ibb-news.com/199159",
+      "source": "www.ibb-news.com",
+      "date": "2026-12-19T17:42:00.734297Z"
+    },
+    {
+      "title": "تعزية ومواساة للشيخ صالح الخضر أمصاد في وفاة زوجته",
+      "url": "https://www.adngad.net/news/909032",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276094Z"
+    },
+    {
+      "title": "سابقةٌ تاريخية في الملاعب اليمنية.. وصول أضخم منظومة إنارة بتصنيف [FIFA B] إلى إستاد سيئون الأولمبي!",
+      "url": "https://www.adngad.net/news/909031",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276201Z"
+    },
+    {
+      "title": "رئيس نادي العين بأبين يطالب بتصحيح مسار الجمعية العمومية لاتحاد الكرة ويدعو الأندية لتوحيد موقفها",
+      "url": "https://www.adngad.net/news/909030",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276267Z"
+    },
+    {
+      "title": "اختتام برنامج تدريبي لتأهيل القادة المجتمعيين والمؤثرين وصنّاع المحتوى الإعلامي في لحج",
+      "url": "https://www.adngad.net/news/909029",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276329Z"
+    },
+    {
+      "title": "قوات الأمن الخاصة احور تحتوي ضحايا حادث مروري شرق احور وتؤمن ممتلكاتهم",
+      "url": "https://www.adngad.net/news/909028",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276392Z"
+    },
+    {
+      "title": "مدير تربية لودر يعزي الشيخ صالح الخضر الصاد في وفاة حرمه",
+      "url": "https://www.adngad.net/news/909027",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276455Z"
+    },
+    {
+      "title": "مدير عام زنجبار يتفقد تجهيز سوق «خاص» للأغنام والأعلاف ومواقف مخصصة لمركبات نقل مواد البناء",
+      "url": "https://www.adngad.net/news/909026",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276516Z"
+    },
+    {
+      "title": "جامعة عدن تنضم إلى شبكة المركز الإقليمي العربي للتعليم عن بُعد",
+      "url": "https://www.adngad.net/news/909025",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276577Z"
+    },
+    {
+      "title": "في عرس رياضي جامعي وتتويج لأبطال أربع بطولات.. جامعة عدن تحتفي بأبطالها",
+      "url": "https://www.adngad.net/news/909024",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276637Z"
+    },
+    {
+      "title": "جامعة المهرة تحتفي باليوم العالمي للغة العربية بفعالية علمية عن الرواية اليمنية",
+      "url": "https://www.adngad.net/news/909023",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276724Z"
+    },
+    {
+      "title": "إطلاق نار يستهدف مبنى إدارة صندوق النظافة ومركباته في المهرة عقب اتفاق تعليق الإضراب",
+      "url": "https://www.adngad.net/news/909022",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276785Z"
+    },
+    {
+      "title": "نادي سيئون يعزز مجلس شرفه بانضمام شخصية اقتصادية ووطنية بارزة",
+      "url": "https://www.adngad.net/news/909021",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276844Z"
+    },
+    {
+      "title": "إنذار طوارئ إنساني.. أزمة المياه في سرار تهدد حياة السكان وتنذر بمخاطر النزوح الداخلي",
+      "url": "https://www.adngad.net/news/909020",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276912Z"
+    },
+    {
+      "title": "مدير عام شركة النفط بعدن الدكتور صالح الجريري في حوار خاص مع «عدن الغد»: الوضع التمويني مستقر تماماً والمخزون الاستراتيجي آمن ومطمئن",
+      "url": "https://www.adngad.net/news/909019",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.276976Z"
+    },
+    {
+      "title": "وزيرة الخارجية تدعو الصليب الأحمر وأطباء بلا حدود والهجرة الدولية للضغط على الحوثي لرفع الحصار عن تعز فوراً",
+      "url": "https://www.adngad.net/news/909018",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277076Z"
+    },
+    {
+      "title": "محافظة ريمة تطالب بتحرك دولي عاجل لإنهاء الحصار الحوثي على مدينة تعز",
+      "url": "https://www.adngad.net/news/909017",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277168Z"
+    },
+    {
+      "title": "\"مسام\" يتلف 11,446 لغماً وذخيرة ومخلفات حرب خلال 4 أيام في أبين ولحج",
+      "url": "https://www.adngad.net/news/909016",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277260Z"
+    },
+    {
+      "title": "مختبرات العولقي التخصصية تطلق مبادرة توعوية بخصم 25% على فحوصات ما قبل الزواج",
+      "url": "https://www.adngad.net/news/909015",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277347Z"
+    },
+    {
+      "title": "نقطة القارة البيضاء تضبط 4 كيلو حشيش وأدوات \"شبو\" شرق الحامي وتكرّم أفرادها",
+      "url": "https://www.adngad.net/news/909014",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277429Z"
+    },
+    {
+      "title": "المحافظ شيخ يناقش مع نائب رئيس مجلس النواب مستجدات الأوضاع في العاصمة عدن وسبل رفع الحصار عن تعز",
+      "url": "https://www.adngad.net/news/909013",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277489Z"
+    },
+    {
+      "title": "الأمن الوطني بالضالع يكشف أسباب توقيف أحد منتسبيه ويوضح ملابسات القضية",
+      "url": "https://www.adngad.net/news/909012",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277546Z"
+    },
+    {
+      "title": "قواتنا تستهدف تجمعات حوثية في الجوف وتدمر معدات أشغال جنوب شرق الحزم",
+      "url": "https://www.adngad.net/news/909011",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277605Z"
+    },
+    {
+      "title": "نار «فجر اليمن» تحاصر الحوثيين.. 1353 ضربة و402 قتيل ومصاب في ملحمة تعز والجبهات",
+      "url": "https://www.adngad.net/news/909010",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277663Z"
+    },
+    {
+      "title": "قواتنا تصد هجوماً حوثياً في جبهة الدفاع الجوي بتعز و 20 غارة جوية تدك مواقع المليشيا",
+      "url": "https://www.adngad.net/news/909009",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277746Z"
+    },
+    {
+      "title": "التوجيه المعنوي بشرطة مأرب ينفذ برنامجًا توعويًا لموظفي الهجرة والجوازات",
+      "url": "https://www.adngad.net/news/909008",
+      "source": "www.adngad.net",
+      "date": "2026-12-19T17:42:02.277812Z"
+    },
+    {
+      "title": "الأسواق العالمية تستعيد زخمها.. والتكنولوجيا تقود انتفاضة «وول ستريت»",
+      "url": "https://crater-news.net/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/297897/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548396Z"
+    },
+    {
+      "title": "الذهب والفضة يواصلان التراجع",
+      "url": "https://crater-news.net/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/297894/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548499Z"
+    },
+    {
+      "title": "«بيتكوين» تكافح لوقف النزيف.. و50 مليار دولار خسائر سوقية",
+      "url": "https://crater-news.net/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/297892/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548571Z"
+    },
+    {
+      "title": "رئيس انتقالي مودية يعزي الشيخ صالح الخضر امصاد بوفاة زوجته",
+      "url": "https://crater-news.net/%d9%88%d9%81%d9%8a%d8%a7%d8%aa-%d9%88%d8%aa%d8%b9%d8%a7%d8%b2%d9%8a/297890/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548634Z"
+    },
+    {
+      "title": "المخاطر الجيوسياسية ترفع أسعار النفط",
+      "url": "https://crater-news.net/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/297888/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548721Z"
+    },
+    {
+      "title": "الإكوادور.. فيضانات قوية تخلف 11 قتيلاً و12 مفقوداً",
+      "url": "https://crater-news.net/%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d8%af%d9%88%d9%84%d9%8a%d8%a9/%d8%af%d9%88%d9%84%d9%8a%d8%a9/297885/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548784Z"
+    },
+    {
+      "title": "روسيا تتهم أوكرانيا بالتصعيد في البحر الأسود",
+      "url": "https://crater-news.net/%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d8%af%d9%88%d9%84%d9%8a%d8%a9/%d8%af%d9%88%d9%84%d9%8a%d8%a9/297883/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548846Z"
+    },
+    {
+      "title": "حلم الطفولة.. هل يضحي ماركو روبيو بالبيت الأبيض من أجل كوبا؟",
+      "url": "https://crater-news.net/%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d8%af%d9%88%d9%84%d9%8a%d8%a9/%d8%af%d9%88%d9%84%d9%8a%d8%a9/297880/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548904Z"
+    },
+    {
+      "title": "مجلس الأمن يقر انسحاب «اليونيفيل» من لبنان بنهاية 2027",
+      "url": "https://crater-news.net/%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d8%af%d9%88%d9%84%d9%8a%d8%a9/297878/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.548963Z"
+    },
+    {
+      "title": "الزيدي يدعو العراقيين إلى استئصال الفكر المتطرف والتصدي لمثيري الفتن",
+      "url": "https://crater-news.net/%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d8%af%d9%88%d9%84%d9%8a%d8%a9/%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/297876/",
+      "source": "crater-news.net",
+      "date": "2026-12-19T17:42:03.549022Z"
+    },
     {
       "title": "الكشف عن نتائج المواجهات بين الجيش والحوثيين شمال غرب تعز والطرف المنتصر",
       "url": "https://www.almashhad.news/news/513561",
@@ -2280,726 +3000,6 @@
       "url": "https://yemennewsnow.com/details/3557552",
       "source": "yemennownews.com",
       "date": "2026-12-18T19:02:15.796757Z"
-    },
-    {
-      "title": "التحالف يعلن تعرض محطة توزيع الأحمال الكهربائية بمنطقة جازان لاعتداء ارهابي حوثي",
-      "url": "https://yemennewsnow.com/details/3557557",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T19:02:15.796857Z"
-    },
-    {
-      "title": "8 دول تصعّد موقفها من الحوثيين.. ماذا جاء في بيان اجتماع برلين؟",
-      "url": "https://yemennewsnow.com/details/3557556",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T19:02:15.796960Z"
-    },
-    {
-      "title": "فرنسا تدين الحصار الحوثي على تعز وتطالب برفعه فورا ودون شروط",
-      "url": "https://yemennewsnow.com/details/3557558",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T19:02:15.797058Z"
-    },
-    {
-      "title": "توقف الرحلات الجوية بمطار الغيضة الدولي يثير استياء شعبي ومطالبات بإعادة تشغيله",
-      "url": "https://almahranews.com/archives/27545",
-      "source": "almahranews.com",
-      "date": "2026-12-18T19:02:23.598657Z"
-    },
-    {
-      "title": "بسم الله الرحمن الرحيم   بيان صادر عن رئيس فرع الاتحاد العام لقبائل الجنوب العربي – محافظة المهرة الشيخ أحمد عبدالله بالحاف",
-      "url": "https://almahranews.com/archives/27535",
-      "source": "almahranews.com",
-      "date": "2026-12-18T19:02:23.598813Z"
-    },
-    {
-      "title": "المجلس الانتقالي الجنوبي يعلن الاثنين المقبل إجازة رسمية بمناسبة الذكرى الـ59 لعيد الاستقلال الوطني",
-      "url": "https://almahranews.com/archives/27531",
-      "source": "almahranews.com",
-      "date": "2026-12-18T19:02:23.598900Z"
-    },
-    {
-      "title": "المهرة تُسقط رهانات المكونات المستحدثة وعي شعبي متجدد لحماية المشروع الجنوبي ومكتسباته",
-      "url": "https://almahranews.com/archives/27525",
-      "source": "almahranews.com",
-      "date": "2026-12-18T19:02:23.598987Z"
-    },
-    {
-      "title": "الأمانة العامة تعقد اجتماعاً استثنائياً لمناقشة الاستعدادات لمليونية ذكرى الاستقلال في العاصمة عدن",
-      "url": "https://almahranews.com/archives/27516",
-      "source": "almahranews.com",
-      "date": "2026-12-18T19:02:23.599073Z"
-    },
-    {
-      "title": "اتساع رقعة الاحتجاجات الصحية بالمهرة.. حقوق الكوادر بين المطالب المشروعة ومسؤولية السلطة المحلية",
-      "url": "https://almahranews.com/archives/27512",
-      "source": "almahranews.com",
-      "date": "2026-12-18T19:02:23.599158Z"
-    },
-    {
-      "title": "وساطة قبلية لتسليم مدينة تعز سلمياً لصنعاء وتأمين خروج ما تبقى من قيادات الاصلاح",
-      "url": "https://taiztoday.net/2026/12/18/%d9%88%d8%b3%d8%a7%d8%b7%d8%a9-%d9%82%d8%a8%d9%84%d9%8a%d8%a9-%d9%84%d8%aa%d8%b3%d9%84%d9%8a%d9%85-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%aa%d8%b9%d8%b2-%d8%b3%d9%84%d9%85%d9%8a%d8%a7%d9%8b-%d9%84%d8%b5/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.802681Z"
-    },
-    {
-      "title": "ناشطون يستعيدون فيديو لرفض المخلافي مبادرة صنعاء: “تاجر بدماء تعز”",
-      "url": "https://taiztoday.net/2026/12/18/%d9%86%d8%a7%d8%b4%d8%b7%d9%88%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d9%8a%d8%af%d9%88%d9%86-%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d9%84%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d9%85%d8%ae%d9%84%d8%a7%d9%81%d9%8a-%d9%85/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.802807Z"
-    },
-    {
-      "title": "سخط شعبي في تعز ضد قيادة الإصلاح ومطالبات بتسليم المدينة سلمياً لقوات صنعاء",
-      "url": "https://taiztoday.net/2026/12/18/%d8%b3%d8%ae%d8%b7-%d8%b4%d8%b9%d8%a8%d9%8a-%d9%81%d9%8a-%d8%aa%d8%b9%d8%b2-%d8%b6%d8%af-%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d9%88%d9%85%d8%b7%d8%a7%d9%84%d8%a8/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.802899Z"
-    },
-    {
-      "title": "مغادرة قيادات عسكرية وسياسية لـ”الإصلاح” مدينة تعز بوساطة قبلية نحو عدن",
-      "url": "https://taiztoday.net/2026/12/18/%d9%85%d8%ba%d8%a7%d8%af%d8%b1%d8%a9-%d9%82%d9%8a%d8%a7%d8%af%d8%a7%d8%aa-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d9%88%d8%b3%d9%8a%d8%a7%d8%b3%d9%8a%d8%a9-%d9%84%d9%80%d8%a7%d9%84%d8%a5%d8%b5%d9%84/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.802986Z"
-    },
-    {
-      "title": "صنعاء تسيطر على “الكريفات” و”أبعر” شرق تعز و”الجبل الأسود” و”جبل حبش” غرباً ​",
-      "url": "https://taiztoday.net/2026/12/18/%d8%b5%d9%86%d8%b9%d8%a7%d8%a1-%d8%aa%d8%b3%d9%8a%d8%b7%d8%b1-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%81%d8%a7%d8%aa-%d9%88%d8%a3%d8%a8%d8%b9%d8%b1-%d8%b4%d8%b1%d9%82-%d8%aa%d8%b9/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.803071Z"
-    },
-    {
-      "title": "غضب شعبي من تحصّن قوات الإصلاح داخل أحياء تعز السكنية",
-      "url": "https://taiztoday.net/2026/12/15/%d8%ba%d8%b6%d8%a8-%d8%b4%d8%b9%d8%a8%d9%8a-%d9%85%d9%86-%d8%aa%d8%ad%d8%b5%d9%91%d9%86-%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d8%af%d8%a7%d8%ae%d9%84-%d8%a3%d8%ad%d9%8a/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.803233Z"
-    },
-    {
-      "title": "تعز: ​صنعاء تحكم سيطرتها على المحور الشرقي لجبل صبر بالكامل وتطوّق قمة “العروس”",
-      "url": "https://taiztoday.net/2026/12/15/%d8%aa%d8%b9%d8%b2-%d8%b5%d9%86%d8%b9%d8%a7%d8%a1-%d8%aa%d8%ad%d9%83%d9%85-%d8%b3%d9%8a%d8%b7%d8%b1%d8%aa%d9%87%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%85%d8%ad%d9%88%d8%b1-%d8%a7%d9%84/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.803352Z"
-    },
-    {
-      "title": "مشائخ تعز يرفعون طلباً إلى صنعاء للسماح بخروج 13 قيادياً وعائلاتهم إلى عدن",
-      "url": "https://taiztoday.net/2026/12/15/%d9%85%d8%b4%d8%a7%d8%a6%d8%ae-%d8%aa%d8%b9%d8%b2-%d9%8a%d8%b1%d9%81%d8%b9%d9%88%d9%86-%d8%b7%d9%84%d8%a8%d8%a7%d9%8b-%d8%a5%d9%84%d9%89-%d8%b5%d9%86%d8%b9%d8%a7%d8%a1-%d9%84%d9%84%d8%b3%d9%85%d8%a7/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.803450Z"
-    },
-    {
-      "title": "تعز: غارة سعودية تستهدف تعزيزات لـ”محور تعز” قرب موقع الشبكة بصبر",
-      "url": "https://taiztoday.net/2026/12/15/%d8%aa%d8%b9%d8%b2-%d8%ba%d8%a7%d8%b1%d8%a9-%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2%d8%a7%d8%aa-%d9%84%d9%80%d9%85%d8%ad%d9%88%d8%b1/",
-      "source": "taiztoday.net",
-      "date": "2026-12-18T19:02:36.803536Z"
-    },
-    {
-      "title": "وقفات شعبية بمحافظة إب تنديدا بجرائم السعودي واعلانا للجهوزية والنفير العام ..",
-      "url": "https://www.ibb-news.com/199153",
-      "source": "www.ibb-news.com",
-      "date": "2026-12-18T19:02:42.942763Z"
-    },
-    {
-      "title": "للحماقة وجوه كثيرة..",
-      "url": "https://www.ibb-news.com/199150",
-      "source": "www.ibb-news.com",
-      "date": "2026-12-18T19:02:42.942888Z"
-    },
-    {
-      "title": "الأخت شرعية !",
-      "url": "https://www.ibb-news.com/199147",
-      "source": "www.ibb-news.com",
-      "date": "2026-12-18T19:02:42.942980Z"
-    },
-    {
-      "title": "زلزال العروس: طوفان الصخور والقيامة النووية القادمة من جبل صبر.",
-      "url": "https://www.ibb-news.com/199142",
-      "source": "www.ibb-news.com",
-      "date": "2026-12-18T19:02:42.943068Z"
-    },
-    {
-      "title": "متى نهزم ومتى ننتصر ؟!",
-      "url": "https://www.ibb-news.com/199140",
-      "source": "www.ibb-news.com",
-      "date": "2026-12-18T19:02:42.943153Z"
-    },
-    {
-      "title": "اتحاد كرة القدم بعدن يكشف أسباب اقتصار بطولة المريسي الـ31 على الأندية العدنية",
-      "url": "https://www.adngad.net/news/908852",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.367823Z"
-    },
-    {
-      "title": "فريق مؤسسة تراحم يهنئ الصحفي نظير كندح بحصوله على بطاقة الصحافة الدولية",
-      "url": "https://www.adngad.net/news/908851",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.367946Z"
-    },
-    {
-      "title": "مكتبا الإعلام بعدن وتعز يناقشا تعزيز التنسيق المشترك وتطوير الأداء الإعلامي",
-      "url": "https://www.adngad.net/news/908850",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368039Z"
-    },
-    {
-      "title": "بدء صرف المرتبات",
-      "url": "https://www.adngad.net/news/908849",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368126Z"
-    },
-    {
-      "title": "مأرب.. وقفة جماهيرية تندد بحصار تعز وتطالب بإسنادها عسكرياً وإنسانياً",
-      "url": "https://www.adngad.net/news/908848",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368211Z"
-    },
-    {
-      "title": "العميد صالح الحكمي يطمئن على صحة مدير عام شرطة السير بعدن في مستشفى عدن العام",
-      "url": "https://www.adngad.net/news/908847",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368334Z"
-    },
-    {
-      "title": "صندوق النظافة بمودية ينفذ حملة طارئة لرفع المخلفات من الخط الدولي",
-      "url": "https://www.adngad.net/news/908846",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368424Z"
-    },
-    {
-      "title": "مؤسسة الجبل التنموية تفتتح مشروع بئر وخزان مياه بالطاقة الشمسية في منطقة جرجر بالملاح",
-      "url": "https://www.adngad.net/news/908845",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368513Z"
-    },
-    {
-      "title": "في نهائي مثير.. ركن الخط يتجاوز الديوان ويتوج بطلا لبطولة العريش للمخضرمين",
-      "url": "https://www.adngad.net/news/908844",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368599Z"
-    },
-    {
-      "title": "الناشط السياسي أحمد الحسني ينال الماجستير في العلوم السياسية من الجامعة اللبنانية بتقدير جيد جداً",
-      "url": "https://www.adngad.net/news/908843",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368684Z"
-    },
-    {
-      "title": "إدارة وطلاب معهد الدكتور أمين ناشر الصحي فرع أبين يوجّهون الشكر لقيادة المياه بالمحافظة وخنفر",
-      "url": "https://www.adngad.net/news/908842",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368769Z"
-    },
-    {
-      "title": "لحج.. اختتام برنامج تدريبي لتعزيز قدرات المنظمات النسوية في مجال حماية المرأة ومناهضة العنف",
-      "url": "https://www.adngad.net/news/908841",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368852Z"
-    },
-    {
-      "title": "تحالف نساء من أجل السلام: نحو مليون محاصر في تعز و18.3 مليون يواجهون انعداماً حاداً للأمن الغذائي",
-      "url": "https://www.adngad.net/news/908840",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.368937Z"
-    },
-    {
-      "title": "جمعية الوصول الإنساني تدشّن توزيع مشروع الكفالات المحلية للأيتام للنصف الثاني من العام 2026م بمحافظة المهرة",
-      "url": "https://www.adngad.net/news/908839",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369020Z"
-    },
-    {
-      "title": "\"محامون ضد الفساد\" تدين الاعتداء المسلح على المحامي أنور الحيدري في تعز وتطالب بسرعة ضبط الجناة",
-      "url": "https://www.adngad.net/news/908838",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369104Z"
-    },
-    {
-      "title": "رئيس مصلحة التأهيل والإصلاح يزور مركز إنصاف ويبحث سبل تعزيز التعاون المشترك",
-      "url": "https://www.adngad.net/news/908837",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369188Z"
-    },
-    {
-      "title": "جامعة المهرة تشارك في ورشة عمل لتعزيز الشراكة بين القطاعين العام والخاص والمنظمات الدولية والمحلية",
-      "url": "https://www.adngad.net/news/908836",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369272Z"
-    },
-    {
-      "title": "جامعة المهرة تشارك في برنامج تدريبي متخصص عن مخرجات التعلّم وتوظيف الذكاء الاصطناعي في تطوير البرامج الأكاديمية",
-      "url": "https://www.adngad.net/news/908835",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369373Z"
-    },
-    {
-      "title": "حرب لا هوادة فيها ضد \"السم القاتل\".. البريقة تضبط وتتلف كميات من شمة الحوت",
-      "url": "https://www.adngad.net/news/908834",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369457Z"
-    },
-    {
-      "title": "«ثمن نهائي كأس ملك إسبانيا» قرعة سهلة لريال مدريد وبرشلونة",
-      "url": "https://www.adngad.net/news/908833",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369541Z"
-    },
-    {
-      "title": "«كأس الرابطة الإنجليزية» القرعة تفتح الباب أمام نهائي ناري",
-      "url": "https://www.adngad.net/news/908832",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369626Z"
-    },
-    {
-      "title": "صبراً آل الجونة",
-      "url": "https://www.adngad.net/news/908831",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369718Z"
-    },
-    {
-      "title": "وزارة الاتصالات تعلن توفير الإنترنت مجاناً لسكان تعز عبر «ستارلينك» لمدة ثلاثة أشهر",
-      "url": "https://www.adngad.net/news/908830",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369802Z"
-    },
-    {
-      "title": "معارك عنيفة في دبة وجبهة الأقروض بصبر جنوب تعز",
-      "url": "https://www.adngad.net/news/908829",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369884Z"
-    },
-    {
-      "title": "مواجهات عنيفة في الزنوج ومحيط الدفاع الجوي شمال تعز",
-      "url": "https://www.adngad.net/news/908828",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T19:02:44.369966Z"
-    },
-    {
-      "title": "صراعنا مع اليمن.. صراع وطن وهوية ووجود",
-      "url": "https://crater-news.net/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d8%a2%d8%b1%d8%a7%d8%a1/297828/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355143Z"
-    },
-    {
-      "title": "«ثمن نهائي كأس ملك إسبانيا» قرعة سهلة لريال مدريد وبرشلونة",
-      "url": "https://crater-news.net/%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9/297825/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355267Z"
-    },
-    {
-      "title": "قرعة نصف نهائي كأس الرابطة الإنجليزية تنذر بنهائي مثير.. ديربي بعد 37 عامًا أم قمة جديدة؟",
-      "url": "https://crater-news.net/%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9/297822/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355388Z"
-    },
-    {
-      "title": "أيش اخبار أبطال الجنوب في الجبهات؟",
-      "url": "https://crater-news.net/%d9%85%d9%86%d9%88%d8%b9%d8%a7%d8%aa/%d8%a2%d8%af%d8%a7%d8%a8-%d9%88%d9%81%d9%86%d9%88%d9%86/297820/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355476Z"
-    },
-    {
-      "title": "انتقادات حادة لقناة “الجنوب اليوم” واتهامات ببث خطاب يهدد النسيج الاجتماعي في العاصمة عدن",
-      "url": "https://crater-news.net/%d8%a7%d9%84%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/297817/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355562Z"
-    },
-    {
-      "title": "الهيئة الإدارية بمجلس المستشارين تعزّي الدكتور صالح المرفدي بوفاة والدته",
-      "url": "https://crater-news.net/%d9%88%d9%81%d9%8a%d8%a7%d8%aa-%d9%88%d8%aa%d8%b9%d8%a7%d8%b2%d9%8a/297815/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355646Z"
-    },
-    {
-      "title": "ثقافة الاعتذار: بين المروءة والذلّ",
-      "url": "https://crater-news.net/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d8%a2%d8%b1%d8%a7%d8%a1/297811/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355731Z"
-    },
-    {
-      "title": "الأهم الاصطفاف خلف ..وليس صناعة مكونات",
-      "url": "https://crater-news.net/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d8%a2%d8%b1%d8%a7%d8%a1/297809/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355816Z"
-    },
-    {
-      "title": "بثّ سموم الفتن عبر قناة الجنوب اليوم.. أليس الأحرى أن تجمع الطيف الجنوبي لا تفرّغه؟",
-      "url": "https://crater-news.net/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d8%a2%d8%b1%d8%a7%d8%a1/297807/",
-      "source": "crater-news.net",
-      "date": "2026-12-18T19:02:45.355902Z"
-    },
-    {
-      "title": "مقتل 53 طالبًا مع رئيس الفصل بعد اختطافهم من قبل الحوثيين والزج بهم في جبهات القتال في تعز",
-      "url": "https://www.almashhad.news/news/513399",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.364492Z"
-    },
-    {
-      "title": "مقتل عدد من الحراسات الشخصية الخاصة بعبدالملك الحوثي",
-      "url": "https://www.almashhad.news/news/513398",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.364627Z"
-    },
-    {
-      "title": "مغترب يمني يحصد الجائزة الكبرى.. سيارة موديل 2026 في احد المسابقات بالسعودية - فيديو",
-      "url": "https://www.almashhad.news/news/513397",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.364748Z"
-    },
-    {
-      "title": "الكشف عن أسماء القيادات الحوثية المتورطة في جريمة قتل نزلاء سجن الأمن والمخابرات في صعدة",
-      "url": "https://www.almashhad.news/news/513396",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.364837Z"
-    },
-    {
-      "title": "الحوثيون يفرضون إتاوة شهرية على محطات الكهرباء الخاصة ويعتقلون الرافضين في صنعاء",
-      "url": "https://www.almashhad.news/news/513395",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.364925Z"
-    },
-    {
-      "title": "الحوثيون يحوّلون منابر الجمعة إلى منصات تحريض للقتال ضد أبناء تعز",
-      "url": "https://www.almashhad.news/news/513394",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365011Z"
-    },
-    {
-      "title": "بتوجيهات الداؤودي.. صناعة البريقة تتلف شمة الحوت المحظورة وتتوعد المخالفين بحملات لا تتوقف",
-      "url": "https://www.almashhad.news/news/513393",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365096Z"
-    },
-    {
-      "title": "أوكرانيا تضرب جسر القرم مجدداً وتوقف الحركة وبوتين كان قد توعد برد أشد إيلاماً",
-      "url": "https://www.almashhad.news/news/513392",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365185Z"
-    },
-    {
-      "title": "كانوا ينتظرون المسافرين على خط عتق - العبر.. إبطال عبوتين ناسفتين في جردان قبل وقوع الكارثة",
-      "url": "https://www.almashhad.news/news/513391",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365275Z"
-    },
-    {
-      "title": "سعر الذهب اليوم في مصر الجمعة 18 ديسمبر 2026.. ارتفاع جديد",
-      "url": "https://www.almashhad.news/news/513390",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365361Z"
-    },
-    {
-      "title": "سموم في مخازن عدن.. الصناعة بالمنصورة تضبط آلاف الكراتين التالفة والمهربة والمحظورة وتغلق هنجراً بالمبيدات",
-      "url": "https://www.almashhad.news/news/513389",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365447Z"
-    },
-    {
-      "title": "لا تهريب ولا عبث في مياه سقطرى.. القوات البحرية وخفر السواحل يمشطان قلنسية ويضبطان السفن المخالفة",
-      "url": "https://www.almashhad.news/news/513388",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365533Z"
-    },
-    {
-      "title": "بنك اليابان يرفع الفائدة للمرة الثالثة هذا العام إلى أعلى مستوى لها منذ 31 عاماً",
-      "url": "https://www.almashhad.news/news/513387",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365617Z"
-    },
-    {
-      "title": "باحثون روس يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي",
-      "url": "https://www.almashhad.news/news/513386",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365782Z"
-    },
-    {
-      "title": "58 غارة تستهدف مواقع ومركز قيادة وتحيّد 181عنصرًا حوثيًا خلال 24 ساعة في تعز",
-      "url": "https://www.almashhad.news/news/513385",
-      "source": "www.almashhad-alyemeni.com",
-      "date": "2026-12-18T14:13:17.365879Z"
-    },
-    {
-      "title": "تعز أحرجت الجميع",
-      "url": "https://albiladn.net/%d8%a7%d8%b1%d8%a7%d8%a1-%d9%88%d9%83%d8%aa%d8%a7%d8%a8%d8%a7%d8%aa/106074/",
-      "source": "www.albiladn.net",
-      "date": "2026-12-18T14:13:33.318301Z"
-    },
-    {
-      "title": "توجيهات رئاسية بتغطية اشتراكات «ستارلينك» في تعز لـ3 أشهر وإتاحة الإنترنت مجاناً للمواطنين",
-      "url": "https://albiladn.net/news/106071/",
-      "source": "www.albiladn.net",
-      "date": "2026-12-18T14:13:33.318430Z"
-    },
-    {
-      "title": "حصار تعز.. هدايا الأطفال مؤجلة ورحلة العودة أشبه بأفلام المغامرات",
-      "url": "https://almushahid.net/147502/",
-      "source": "www.almushahid.net",
-      "date": "2026-12-18T14:13:42.297772Z"
-    },
-    {
-      "title": "غروندبرغ يبحث في طهران العودة للمسار السياسي باليمن",
-      "url": "https://almushahid.net/147547/",
-      "source": "www.almushahid.net",
-      "date": "2026-12-18T14:13:42.297898Z"
-    },
-    {
-      "title": "من الأخر.. نشوان الحميري وصعدة",
-      "url": "https://nashwannews.com/270472",
-      "source": "www.nashwannews.com",
-      "date": "2026-12-18T14:14:16.758187Z"
-    },
-    {
-      "title": "سياسي المقاومة في ذكرى 2 ديسمبر: دعوة للاستنفار ودعم عملية \"فجر اليمن\"",
-      "url": "https://nashwannews.com/270470",
-      "source": "www.nashwannews.com",
-      "date": "2026-12-18T14:14:16.758338Z"
-    },
-    {
-      "title": "مقاومة حتى النصر!",
-      "url": "https://nashwannews.com/270463",
-      "source": "www.nashwannews.com",
-      "date": "2026-12-18T14:14:16.758748Z"
-    },
-    {
-      "title": "معركة تحرير اليمن.. بين تضحيات الأبطال وزيف الكائنات الافتراضية",
-      "url": "https://nashwannews.com/270462",
-      "source": "www.nashwannews.com",
-      "date": "2026-12-18T14:14:16.758833Z"
-    },
-    {
-      "title": "هل تنعكس الموجة الديمقراطية الزرقاء سلبا على الحرب في اليمن؟",
-      "url": "https://nashwannews.com/270459",
-      "source": "www.nashwannews.com",
-      "date": "2026-12-18T14:14:16.759019Z"
-    },
-    {
-      "title": "تعز بين الدعم المعلن وواقع الحصار.. مساعدات على الورق وأرقام تكشف اتساع الكارثة",
-      "url": "https://www.newsyemen.net/news107105.html",
-      "source": "www.newsyemen.net",
-      "date": "2026-12-18T14:14:17.168961Z"
-    },
-    {
-      "title": "الغرب يعيد حساباته مع الإخوان المسلمين.. مراجعات متأخرة بعد تجارب السلطة",
-      "url": "https://www.newsyemen.net/news107091.html",
-      "source": "www.newsyemen.net",
-      "date": "2026-12-18T14:14:17.170069Z"
-    },
-    {
-      "title": "تعز أحرجت الجميع",
-      "url": "https://albiladn.net/%d8%a7%d8%b1%d8%a7%d8%a1-%d9%88%d9%83%d8%aa%d8%a7%d8%a8%d8%a7%d8%aa/106074/",
-      "source": "albiladn.net",
-      "date": "2026-12-18T14:14:41.353881Z"
-    },
-    {
-      "title": "توجيهات رئاسية بتغطية اشتراكات «ستارلينك» في تعز لـ3 أشهر وإتاحة الإنترنت مجاناً للمواطنين",
-      "url": "https://albiladn.net/news/106071/",
-      "source": "albiladn.net",
-      "date": "2026-12-18T14:14:41.354008Z"
-    },
-    {
-      "title": "عاجل | الحوثيون يعلنون السيطرة على الشقب وكحلان بتعز وسط تقارير عن خسائر بشرية كبيرة",
-      "url": "https://yemennewsnow.com/details/3557333",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.393495Z"
-    },
-    {
-      "title": "بشرى سارة .. قريبا صرف رواتب هذه القوات وعبر هذه البنك",
-      "url": "https://yemennewsnow.com/details/3557320",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.393626Z"
-    },
-    {
-      "title": "غموض يحيط بمصير عبدالملك الحوثي عقب ضربات استهدفت مخابئ جبلية في صعدة",
-      "url": "https://yemennewsnow.com/details/3557331",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.393738Z"
-    },
-    {
-      "title": "الكشف عن أسماء خمسة قيادات حوثية متهمة بالتورط في مقتل أكثر من 67 معتقلاً في صعدة",
-      "url": "https://yemennewsnow.com/details/3557332",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.393838Z"
-    },
-    {
-      "title": "مأساة في تعز.. مصادر تتحدث عن مقتل 53 طالباً بينهم رئيس فصلهم عقب استدراجهم للقتال مع الحوثيين",
-      "url": "https://yemennewsnow.com/details/3557336",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.393926Z"
-    },
-    {
-      "title": "شاعر موالٍ للحوثيين يهدد الضالع بسبب تضامنها مع تعز ويثير موجة غضب واسعة",
-      "url": "https://yemennewsnow.com/details/3557335",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394013Z"
-    },
-    {
-      "title": "مصدر ميداني: الوضع في العروس ووتير تحت السيطرة والمقاتلون يواصلون الصمود",
-      "url": "https://yemennewsnow.com/details/3557334",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394099Z"
-    },
-    {
-      "title": "عاجل | مواجهات عنيفة بين الجيش والحو ثيين في جبهة الأقروض جنوبي تعز",
-      "url": "https://yemennewsnow.com/details/3557337",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394184Z"
-    },
-    {
-      "title": "شهيدة وجريحان جراء قصف حو ثي استهدف حي المطار القديم بمدينة تعز",
-      "url": "https://yemennewsnow.com/details/3557330",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394269Z"
-    },
-    {
-      "title": "صناعة البريقة يواصل إتلاف شمة الحوت المحظورة",
-      "url": "https://yemennewsnow.com/details/3557323",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394355Z"
-    },
-    {
-      "title": "استشهاد جندي وإصابة خمسة من قوات درع الوطن بانفجار عبوات نا سفة في حضرموت",
-      "url": "https://yemennewsnow.com/details/3557339",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394440Z"
-    },
-    {
-      "title": "النقابة العامة لعمال البلديات وصناديق النظافة تعلن تضامنها مع عمال النظافة في المهرة وتدين الاعتداء عليهم",
-      "url": "https://yemennewsnow.com/details/3557344",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394533Z"
-    },
-    {
-      "title": "عاجل: الشيخ حمد بن فدغم  يعلن تجهيز قوة من 3600 مقاتل لفك الحصار عن تعز",
-      "url": "https://yemennewsnow.com/details/3557348",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394619Z"
-    },
-    {
-      "title": "وزارة الخارجية تبعث برسالة إلى الأمين العام للأمم المتحدة ورئيس مجلس الأمن بشأن تداعيات الحصار الحوثي على تعز",
-      "url": "https://yemennewsnow.com/details/3557349",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394721Z"
-    },
-    {
-      "title": "رئيس مجلس النواب يعزي بوفاة المناضل راشد محمد ثابت",
-      "url": "https://yemennewsnow.com/details/3557350",
-      "source": "yemennownews.com",
-      "date": "2026-12-18T14:14:44.394809Z"
-    },
-    {
-      "title": "النقابة العامة لعمال البلديات وصناديق النظافة تعلن تضامنها مع عمال النظافة في المهرة وتدين الاعتداء عليهم",
-      "url": "https://www.adngad.net/news/908821",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.165617Z"
-    },
-    {
-      "title": "قيادة مجلس المستقبل الجنوبي بوادي حضرموت تعقد لقاءً تشاورياً بالقطن وتعلن التوافق على رئيس الهيئة التنفيذية بالمديرية",
-      "url": "https://www.adngad.net/news/908820",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.165791Z"
-    },
-    {
-      "title": "صناعة البريقة يواصل إتلاف شمة الحوت المحظورة",
-      "url": "https://www.adngad.net/news/908819",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.165887Z"
-    },
-    {
-      "title": "جامعة حضرموت تختتم مشاركتها في منتدى QSللمنطقة العربية 2026",
-      "url": "https://www.adngad.net/news/908818",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.165976Z"
-    },
-    {
-      "title": "مازالت على الجدران ذاكرتي (شعر)",
-      "url": "https://www.adngad.net/news/908817",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166064Z"
-    },
-    {
-      "title": "باحث يمني من حضرموت ينضم إلى المنظومة البحثية اليابانية لمركز أبحاث الارض EORC وكالة استكشاف الفضاء اليابانية JAXA*",
-      "url": "https://www.adngad.net/news/908816",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166152Z"
-    },
-    {
-      "title": "موجتان من البرد القارس تضربان اليمن الأسبوع المقبل وتحذيرات من تشكّل الصقيع",
-      "url": "https://www.adngad.net/news/908815",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166237Z"
-    },
-    {
-      "title": "عدن ملتقى الجذور والألحان\nتحقيق في الأصول العائلية والجغرافية لثلاثة من رواد الغناء العدني",
-      "url": "https://www.adngad.net/news/908814",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166320Z"
-    },
-    {
-      "title": "الأولى على الجمهورية بلا وظيفة..حكاية \"شريفة\" التي تعرّي واقع الكفاءة والانتظار.!",
-      "url": "https://www.adngad.net/news/908813",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166405Z"
-    },
-    {
-      "title": "الصحفي \"نظير كندح\" يحصل على بطاقة الصحافة الدولية",
-      "url": "https://www.adngad.net/news/908812",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166490Z"
-    },
-    {
-      "title": "موقف إنساني لا يُنسى رحم الله الدكتور سليم الجونة",
-      "url": "https://www.adngad.net/news/908811",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166574Z"
-    },
-    {
-      "title": "مديرة مستشفى المصافي لـ«عدن الغد»: توقف المصفاة أثّر على ميزانيتنا وتوفير الأدوية.. لكننا مستمرون في تقديم خدماتنا الطبية",
-      "url": "https://www.adngad.net/news/908810",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166660Z"
-    },
-    {
-      "title": "رئيس عمليات اللواء 111 مشاة بأحور يشيد بجهود سلطة أبين في نقل معدات كهرباء المديرية من عدن",
-      "url": "https://www.adngad.net/news/908809",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166790Z"
-    },
-    {
-      "title": "مؤسسة رؤية عدن للتنمية.. عامٌ من العطاء والعمل المجتمعي، وأثرٌ يتجدد في مسيرة التنمية",
-      "url": "https://www.adngad.net/news/908808",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166881Z"
-    },
-    {
-      "title": "شهران من الظلام.. أهالي حي الجرشب بمودية يناشدون قيادة كهرباء أبين والمحافظ التدخل العاجل لإنهاء معاناتهم",
-      "url": "https://www.adngad.net/news/908807",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.166968Z"
-    },
-    {
-      "title": "افتتاح مشروع الطاقة الشمسية لمصنع الصفوة فيد في لحج ووفورات اقتصادية تبلغ 540 ألف دولار سنوياً",
-      "url": "https://www.adngad.net/news/908806",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.167057Z"
-    },
-    {
-      "title": "فتح وإغلاق خلال دقائق.. حالة من الترقب تربك المسافرين وتنبيهات عاجلة بتأجيل الرحلات",
-      "url": "https://www.adngad.net/news/908805",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.167142Z"
-    },
-    {
-      "title": "مداهمة مخازن «إنماء» و«التقنية» في عدن: ضبط عشرات الآلاف من الكراتين والممنوعات وأجهزة لاسلكية",
-      "url": "https://www.adngad.net/news/908804",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.167226Z"
-    },
-    {
-      "title": "خطب موحدة تحت تهديد الاعتقال: ميليشا الحوثي تشعل التحريض ضد تعز وتفرغ المساجد من روادها",
-      "url": "https://www.adngad.net/news/908803",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.167310Z"
-    },
-    {
-      "title": "تنسيق أمني وعسكري في سقطرى يطوّق الممرات البحرية ويفرض ضوابط الملاحة",
-      "url": "https://www.adngad.net/news/908802",
-      "source": "www.adngad.net",
-      "date": "2026-12-18T14:15:06.167394Z"
     }
   ]
 }
